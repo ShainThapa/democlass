@@ -1,18 +1,25 @@
-import 'package:flutter/cupertino.dart';
+import 'package:flutter/material.dart';
 
-class democlass extends StatefulWidget{
+class DemoClass extends StatefulWidget {
+  const DemoClass({super.key});
+
   @override
-  State<StatefulWidget> createState() {
-    return democlassstate();
-  }
-
+  State<DemoClass> createState() => _DemoClassState();
 }
-class democlassstate extends State<democlass>{
+
+class _DemoClassState extends State<DemoClass> {
   @override
   Widget build(BuildContext context) {
-    return Container(
-      child: Text("Welcome to demo class"),
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text('Demo'),
+      ),
+      body: const Center(
+        child: Text(
+          'Wellcome to demo class',
+          style: TextStyle(fontSize: 18),
+        ),
+      ),
     );
   }
-
 }
