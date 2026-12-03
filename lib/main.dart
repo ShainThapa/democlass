@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:newapp/demo.dart';
 
 void main() {
   runApp(const MyApp());
@@ -17,6 +16,30 @@ class MyApp extends StatelessWidget {
         useMaterial3: true,
       ),
       home: const DemoClass(),
+    );
+  }
+}
+
+class DemoClass extends StatefulWidget {
+  const DemoClass({super.key});
+
+  @override
+  State<DemoClass> createState() => _DemoClassState();
+}
+
+class _DemoClassState extends State<DemoClass> {
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text('Demo'),
+      ),
+      body: const Center(
+        child: Text(
+          'Wellcome to demo class',
+          style: TextStyle(fontSize: 18),
+        ),
+      ),
     );
   }
 }
